@@ -1,1 +1,38 @@
 # Tejas_nadgauda
+
+A brief description of the project goes here. This repository contains the source code for the Tejas_nadgauda project.
+
+## Getting Started
+
+```bash
+# Clone the repository
+git clone https://github.com/yourusername/Tejas_nadgauda.git
+cd Tejas_nadgauda
+
+# Install dependencies (if any)
+# For example, with npm:
+# npm install
+# Or with pip:
+# pip install -r requirements.txt
+```
+
+## Usage
+
+Provide brief usage instructions here. For example:
+
+```bash
+# Run the application
+npm start
+```
+
+## Contributing
+
+Contributions are welcome! Please follow these steps:
+1. Fork the repository.
+2. Create a feature branch (`git checkout -b feature/YourFeature`).
+3. Commit your changes.
+4. Open a pull request.
+
+## License
+
+Specify the license under which this project is distributed.
